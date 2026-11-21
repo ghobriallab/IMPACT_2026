@@ -1,5 +1,24 @@
 # Reproducibility History
 
+## 2026-11-21 — Score: 100/100 (Good)
+
+| Category | Score |
+|----------|-------|
+| Step Ordering | 20/20 |
+| Documentation | 25/25 |
+| Path Hygiene | 20/20 |
+| Data Handling | 15/15 |
+| Naming Conventions | 10/10 |
+| Phi   Credential Safety | 10/10 |
+
+**Top issues:**
+- [Step Ordering] 8/37 scripts lack a numeric prefix (e.g. 01_, 02_): config.R, environment.R, config.py (+5 more)
+
+_Run at 2026-11-21T15:56:36Z by [run-reproducibility-check](https://github.com/ghobriallab/IMPACT_2026/actions/runs/44921829751)_
+
+---
+
+
 ## 2026-11-14 — Score: 100/100 (Good)
 
 | Category | Score |
